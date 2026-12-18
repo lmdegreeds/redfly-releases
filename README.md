@@ -1,10 +1,10 @@
 # RedFly downloads
 
-Official distribution repository for [redfly.app](https://redfly.app/).
+Official distribution repository for [redfly.app](https://redfly.dev/).
 
 ## Downloads
 
-[Download page and compatibility guide](https://redfly.app/#download) · [Latest release assets](https://github.com/lmdegreeds/redfly-releases/releases/latest)
+[Download page and compatibility guide](https://redfly.dev) · [Latest release assets](https://github.com/lmdegreeds/redfly-releases/releases/latest)
 
 Choose the correct build for your phone or controller on the website and follow its installation instructions. Release assets include RedFly, RedPilot, Pilot and controller utilities. Files are migrated without changing their contents; existing APK signatures are preserved.
 
@@ -12,7 +12,7 @@ Choose the correct build for your phone or controller on the website and follow 
 
 ## Скачать
 
-[Выбор сборки и инструкции](https://redfly.app/?lang=ru#download) · [Файлы последнего релиза](https://github.com/lmdegreeds/redfly-releases/releases/latest)
+[Выбор сборки и инструкции](https://redfly.dev) · [Файлы последнего релиза](https://github.com/lmdegreeds/redfly-releases/releases/latest)
 
 Выбери подходящую сборку для телефона или пульта на сайте. APK и утилиты перенесены без изменений; контрольные суммы находятся в `SHA256SUMS.txt`.
 
