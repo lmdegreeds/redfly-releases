@@ -1,6 +1,6 @@
 # RedFly downloads
 
-Official distribution repository for [redfly.app](https://redfly.dev/).
+Official distribution repository for [redfly.dev](https://redfly.dev/).
 
 ## Downloads
 
